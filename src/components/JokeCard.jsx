@@ -11,7 +11,7 @@ export const JokeCard = () => {
       const res = await axios.get(
         "https://official-joke-api.appspot.com/random_joke"
       );
-      console.log(res.data);
+      //   console.log(res.data);
       setJoke(res.data);
       setLoading(false);
     } catch (error) {
